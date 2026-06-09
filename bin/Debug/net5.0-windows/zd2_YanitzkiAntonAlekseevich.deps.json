@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "zd2_YanitzkiAntonAlekseevich/1.0.0": {
+        "runtime": {
+          "zd2_YanitzkiAntonAlekseevich.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "zd2_YanitzkiAntonAlekseevich/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

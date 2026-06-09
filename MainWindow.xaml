@@ -1,0 +1,38 @@
+﻿<Window x:Class="zd2_YanitzkiAntonAlekseevich.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:zd2_YanitzkiAntonAlekseevich"
+        mc:Ignorable="d"
+        Title="Телефонная книга" Height="450" Width="800">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Телефонная книга">
+                <MenuItem Header="Вывод всех контактов" Click="MenuShowAll_Click"/>
+                <MenuItem Header="Поиск по имени" Click="MenuFindByName_Click"/>
+                <MenuItem Header="Добавление контакта (Объект)" Click="MenuAddObj_Click"/>
+                <MenuItem Header="Перегрузка добавления (Имя, Тел)" Click="MenuAddStrings_Click"/>
+                <MenuItem Header="Удаление контакта (Выделенный)" Click="MenuRemoveObj_Click"/>
+                <MenuItem Header="Перегрузка удаления (По имени)" Click="MenuRemoveName_Click"/>
+                <MenuItem Header="Сохранение в файл" Click="MenuSave_Click"/>
+                <Separator/>
+                <MenuItem Header="Выход из программы" Click="MenuExit_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="10" Height="40">
+            <Label Content="Имя:" VerticalAlignment="Center"/>
+            <TextBox x:Name="TxtName" Width="130" Margin="5" VerticalAlignment="Center"/>
+
+            <Label Content="Телефон:" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            <TextBox x:Name="TxtPhone" Width="130" Margin="5" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <DataGrid x:Name="DgvContacts" 
+                  AutoGenerateColumns="True" 
+                  IsReadOnly="True" 
+                  SelectionMode="Single"
+                  Margin="10"/>
+    </DockPanel>
+</Window>
